@@ -20,22 +20,24 @@ Permite **adicionar itens**, **remover itens** e **calcular o total**.
 - Mostra resultado final
 
 ## 📂 Estrutura
+```
 src/
 ├─ dominio/
 │ ├─ Carrinho.java
 │ └─ Item.java
 └─ Main.java
-
+```
 ## ▶️ Exemplo de Saída
+```
 X-Burguer Foi adicionado no carrinho!
 Coca-Cola 350ml Foi adicionado no carrinho!
 Batata Frita Foi adicionado no carrinho!
 Coca-Cola 350ml Foi removido do carrinho!
-
 -------- Itens dentro do carrinho --------
 Nome: X-Burger, Preço: 15.0, Código: 101
 Nome: Batata Frita, Preço: 7.25, Código:103
 Total a ser pago: R$22.25
+```
 
 ## 👨‍💻 Autor
 
